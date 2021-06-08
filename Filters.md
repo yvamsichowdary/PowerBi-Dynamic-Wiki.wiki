@@ -2,7 +2,7 @@
 |:-----------------------------------------|
 All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Control report filters](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/control-report-filters). |
 
-As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can apply filters when loading a report.  You can also change filters dynamically. This allows you to create your own custom filter pane to match the brand of your application, and to automatically apply filters on some other context of your application to help show the user the correct visual/information.
+As you may have read from the [Embed Configuration Details](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details) page, you can apply filters when loading a report.  You can also change filters dynamically. This allows you to create your own custom filter pane to match the brand of your application, and to automatically apply filters on some other context of your application to help show the user the correct visual/information.
 
 # Report Level Filters
 
@@ -54,15 +54,15 @@ export enum FilterType {
 }
 ```
 # Page Level and Visual Level Filters
-As you may have read in [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
+As you may have read in [Understanding the Object Hierarchy](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
 
 It's important to understand that all of these filters are independent and adding or removing to one level does not implicitly change another.
 
 In order to set page level and/or visual level filters, the requested page/visual instance is needed,
 
-* For retrieving a Page instance follow one of the methods on <a href="https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation">Page Navigation</a>.
+* For retrieving a Page instance follow one of the methods on <a href="https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Page-Navigation">Page Navigation</a>.
 
-* For retrieving a Visual instance follow <a href="https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals">Get Visuals</a>.
+* For retrieving a Visual instance follow <a href="https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Get-Visuals">Get Visuals</a>.
 
 ## Page Level Filters
 

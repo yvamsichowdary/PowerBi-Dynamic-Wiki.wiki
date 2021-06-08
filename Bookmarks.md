@@ -3,7 +3,7 @@
 All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Enhance your users' experience with bookmarks](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/report-bookmarks). |
 
 By using bookmarks in Power BI, you can capture the current configured view of a report page, including filtering and the state of visuals.
-> **Note:** For personal bookmarks see [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks).
+> **Note:** For personal bookmarks see [here](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Personal-Bookmarks).
 
 ## Bookmarks in Power BI
 
@@ -41,7 +41,7 @@ state: a Base64 serialization of a bookmark state. You can save it and apply it 
 
 ### Apply bookmark on load
 
-To apply a bookmark on report load please read [Embed-Configuration-Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
+To apply a bookmark on report load please read [Embed-Configuration-Details](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details)
 
 ### Code Samples
 

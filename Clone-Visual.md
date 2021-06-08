@@ -7,8 +7,8 @@ It's helpful when you want to create copies of one visual with different filters
 
 ## API Definition
 
-For a definition of IFilter please see [Filters Wiki page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
-For a definition of IVisualLayout please see [Custom layout Wiki page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout).
+For a definition of IFilter please see [Filters Wiki page](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Filters).
+For a definition of IVisualLayout please see [Custom layout Wiki page](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Custom-Layout).
 
 ```javascript
 interface ICloneVisualRequest {
@@ -37,7 +37,7 @@ Visual object has a method called **clone** which is defined as:
 clone(request: models.ICloneVisualRequest = {}): Promise<ICloneVisualResponse>
 ```
 
-To get a list of visual on a report please see [Get-Visuals Wiki](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals).
+To get a list of visual on a report please see [Get-Visuals Wiki](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Get-Visuals).
 
 ### Code Sample
 

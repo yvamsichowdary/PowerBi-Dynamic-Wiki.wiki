@@ -23,8 +23,8 @@ The personal bookmarks feature allows end users to save and apply bookmarks with
 
 ## Using personal bookmarks
 
-In order to create, apply, delete, update or rename a personal bookmark, the bookmark pane should be visible. See [here](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details#settings) how to show it.
+In order to create, apply, delete, update or rename a personal bookmark, the bookmark pane should be visible. See [here](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details#settings) how to show it.
 
 When enabled and having the right permissions, the personal bookmarks tab will show in the bookmark pane and will expose the personal bookmark actions via UI.
 
-> **Note:** Personal bookmarks actions aren't supported by API. For report bookmarks, see [here](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks).
+> **Note:** Personal bookmarks actions aren't supported by API. For report bookmarks, see [here](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Bookmarks).

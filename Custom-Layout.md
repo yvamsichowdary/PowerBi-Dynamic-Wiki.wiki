@@ -5,7 +5,7 @@ All our Client APIs documentation and references can be found in the new [Power 
 Use custom layout to embed a report with different layout than in original report.
 Defining a new layout varies between defining only a page size, or controlling visual sizes, position and visibility.
 
-To define a custom layout, define custom layout object and pass it into settings object in embed configuration. In addition, set LayoutType to Custom. See [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page for more details.
+To define a custom layout, define custom layout object and pass it into settings object in embed configuration. In addition, set LayoutType to Custom. See [Embed Configuration Details](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details) page for more details.
 
 ```javascript
 var embedConfig = {
@@ -106,7 +106,7 @@ enum VisualContainerDisplayMode {
 
 ## Update Layout
 
-You can use updateSettings method to update the report layout any time while the report is loaded. See [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
+You can use updateSettings method to update the report layout any time while the report is loaded. See [Update Settings](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Update-Settings)
 
 ## Full code example
 

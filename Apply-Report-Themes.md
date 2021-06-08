@@ -16,7 +16,7 @@ It allows for example to load the same report with different themes to different
 The applied theme can also be changed after the report is loaded, to support scenarios where the end-user selects a theme from a list and see the style changes applied to the report immediately without reloading.
 
 Finally a new embedded report can be created with a theme applied on it. New visuals added to the report will respect the theme style. 
-See also the ['Create Report Embed View'](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View) page.
+See also the ['Create Report Embed View'](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Create-Report-in-Embed-View) page.
 
 ## Interfaces and APIs
 An object of type IReportTheme can be passed to the embedded configuration or to the applyTheme API to support the scenarios mentioned above.

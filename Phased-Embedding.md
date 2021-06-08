@@ -32,7 +32,7 @@ To improve the end-user experience and provide more flexibility for developers, 
 
 For example, you can use it to get pages and then decide which page to show the end-user.
 
-This function requires an `HTML element` and an `IEmbedConfiguration` object (See [Embedding Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)) similar to `powerbi.embed(...)`.
+This function requires an `HTML element` and an `IEmbedConfiguration` object (See [Embedding Configuration](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details)) similar to `powerbi.embed(...)`.
 
 ```javascript
 // Building the config object
@@ -58,12 +58,12 @@ report.on("loaded", function() {
 }
 ```
 
-Once the load is completed, a ```'loaded'``` event will be fired (see [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events#full-list-of-events-and-their-response-values)). 
+Once the load is completed, a ```'loaded'``` event will be fired (see [Handling Events](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Handling-Events#full-list-of-events-and-their-response-values)). 
 
 ## Render
 Finally, in case you used ```powerbi.load()```, you will need to use ```report.render()``` to continue the report rendering.
 
-A ```'rendered'``` event will be fired once the render is completed (see [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events#full-list-of-events-and-their-response-values)).
+A ```'rendered'``` event will be fired once the render is completed (see [Handling Events](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Handling-Events#full-list-of-events-and-their-response-values)).
 
 
 ```javascript
@@ -94,10 +94,10 @@ report.on('loaded',async () => {
 
 ## Supported APIs:
 
-* [Visuals](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) - Get page visuals.
-* [Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes) - Apply report theme.
-* [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters) - Set, get and reset for all level filters (report, page and visual). 
-* [Slicers](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Slicers) - Set and get slicers state.
-* [Page navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation) - Report set page and page set active and report get pages.
-* [Update settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
-* [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks) - Get and apply bookmark (capture bookmarks is not supported).
+* [Visuals](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Get-Visuals) - Get page visuals.
+* [Themes](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Apply-Report-Themes) - Apply report theme.
+* [Filters](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Filters) - Set, get and reset for all level filters (report, page and visual). 
+* [Slicers](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Slicers) - Set and get slicers state.
+* [Page navigation](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Page-Navigation) - Report set page and page set active and report get pages.
+* [Update settings](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Update-Settings)
+* [Bookmarks](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Bookmarks) - Get and apply bookmark (capture bookmarks is not supported).

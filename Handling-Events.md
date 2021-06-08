@@ -53,7 +53,7 @@ dataSelected
 
 commandTriggered
        Raised when end user clicks on extension command.
-       [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
+       [Menu Commands Extension](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Menu-Commands-Extension)
 
 buttonClicked
        Raised when a user clicks on a Report button

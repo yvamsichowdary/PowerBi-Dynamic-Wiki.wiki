@@ -84,12 +84,12 @@ report.on("swipeEnd", function(event) {
 ```
 
 **Notes**
-* You can use [phased loading](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API) in order to use hasLayout before loading the report.
+* You can use [phased loading](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Phased-Embedding-API) in order to use hasLayout before loading the report.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
 * if you want to change page while on mobile layouts it is recommended that you use report.setPage.
 
 # Embed report with custom layout
-You can harness the power of [report embed custom layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout) to create customized layouts that are optimized for mobile display. 
+You can harness the power of [report embed custom layout](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Custom-Layout) to create customized layouts that are optimized for mobile display. 
 
 # Embed dashboard in one column view
 The recommended way to embed dashboard in a mobile device is by using "one column" view. This embeds the dashboard tiles in one single column which best fits mobile display.

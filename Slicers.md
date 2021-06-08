@@ -14,7 +14,7 @@ Slicer state contains the filters applied by the slicer. Support types of filter
 3. Advanced filters.
 4. Relative date filters.
 
-You can read more about filter interfaces and filter target interfaces in the [Filters Documentation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
+You can read more about filter interfaces and filter target interfaces in the [Filters Documentation](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Filters).
 
 ```javascript
 type ISlicerFilter = IBasicFilter | IBasicFilterWithKeys | IAdvancedFilter | IRelativeDateFilter;
@@ -62,7 +62,7 @@ setSlicerState(state: models.ISlicerState): Promise<void>;
 ```
 
 ## Get Slicer state
-To get a slicer state you need to [find the slicer visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) and call a method called getSlicerState on this visual.
+To get a slicer state you need to [find the slicer visual](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Get-Visuals) and call a method called getSlicerState on this visual.
 
 ```javascript
 visual.getSlicerState()
@@ -78,7 +78,7 @@ The result is of type ISlicerState. You can find an example of ISlicerState abov
 If the slicer is in default state (i.e. no filter applied), getSlicerState will return ISlicerState with an empty array of filters.
 
 ## Set Slicer state
-To set a slicer state you need to create a slicer state object, [find the slicer visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) and call setSlicerState with the slicer state you created.
+To set a slicer state you need to create a slicer state object, [find the slicer visual](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Get-Visuals) and call setSlicerState with the slicer state you created.
 To reset a slicer, just call setSlicerState with an empty array of filters.
 
 ```javascript
@@ -188,7 +188,7 @@ visual.setSlicerState({
 });
 ```
 
-Again, You can read more about creating filter object in the [filters documentation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
+Again, You can read more about creating filter object in the [filters documentation](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Filters).
 
 # Custom visual slicers
 

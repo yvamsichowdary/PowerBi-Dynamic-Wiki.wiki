@@ -35,9 +35,9 @@ To control the built-in commands display option, define and pass a command objec
         }
     };
 ```
-To learn more, see [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details).
+To learn more, see [Embed Configuration Details](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details).
 
-Use the updateSettings method to update the added items when the report is loaded. To learn more, see [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings).
+Use the updateSettings method to update the added items when the report is loaded. To learn more, see [Update Settings](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Update-Settings).
 
 ## Menu commands extension
 ### Extensions interfaces
@@ -260,4 +260,4 @@ For each built-in command you can choose between three display options:
 
 ## Selectors
 Selectors are the way to indicate on which objects the settings are applicable. The selector is optional, and when it doesn't appear, it means the settings are applicable for all the visuals in the report. Both menu commands extensions and built-in commands display support selectors.
-You will find more details about selectors in this [page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility#selectors ).
+You will find more details about selectors in this [page](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Visual-header-visibility#selectors ).

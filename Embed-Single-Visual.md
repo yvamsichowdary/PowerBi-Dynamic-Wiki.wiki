@@ -35,11 +35,11 @@ embedUrl: Embed url of the containing report.
 width and height: Optional parameters. If not provided, div element width and height will be used.
 
 
-Learn more about other parameters in [Embed-Configuration-Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details).
+Learn more about other parameters in [Embed-Configuration-Details](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details).
 
 ## Implementation of Single visual embed
 
-Implementation of single visual embed uses the [custom layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout) feature.
+Implementation of single visual embed uses the [custom layout](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Custom-Layout) feature.
 To embed a single visual, we define the default layout as Hidden for all visuals except the one we want to embed.
 In addition, we give the visual the full size of the HTML dev element provided.
 

@@ -76,7 +76,7 @@ var permissions = models.Permissions.View;
 // Embed configuration used to describe the what and how to embed
 // This object is used when calling powerbi.embed
 // This also includes settings and options such as filters
-// You can find more information at https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details
+// You can find more information at https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embed-Configuration-Details
 var config= {
     type: 'report',
     tokenType: models.TokenType.Embed,

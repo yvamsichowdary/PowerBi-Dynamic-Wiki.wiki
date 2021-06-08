@@ -47,7 +47,7 @@ export interface ITileLoadConfiguration {
 This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.
 
 When embedding, the minimum requirements are to have a type, embedUrl, accessToken and id.  These can be specified in the embed configuration object as shown above or as attributes on the element which is why these properties are optional here.
-Read more about AccessToken and TokenType in [Embedding Basics](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics) section.
+Read more about AccessToken and TokenType in [Embedding Basics](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Embedding-Basics) section.
 
 There are additional properties `settings`, `pageName`, and `filters`.
 
@@ -99,7 +99,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
     | selection      |    ✔️      |     ❌      |
     | syncSlicers    |     ✔️     |      ❌     |
     | visualizations |       ✔️   |     ✔️      |
-    > Note: To show personal bookmarks under bookmarks pane, see [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks).
+    > Note: To show personal bookmarks under bookmarks pane, see [here](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Personal-Bookmarks).
 
 2. **Bars**
 
@@ -129,7 +129,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
     > Note: In view mode the action bar is only supported for "Embed for your organization".
     > 
     > For action bar in view mode it’s recommended to enable `UserStateReadWriteAll` permissions to your Azure AD application. 
-    > This permission is required to allow end users to favorite the report and in order to enable [personal bookmarks](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks) and [persistent filters](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters).
+    > This permission is required to allow end users to favorite the report and in order to enable [personal bookmarks](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Personal-Bookmarks) and [persistent filters](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Persistent-Filters).
 
 3. **Filter Pane**
 
@@ -252,7 +252,7 @@ By default the report will load the last modified page (i.e. the active page dur
 
 2. **Pre-applied Filters**
 By default the report will load with the filters that are saved to the report; however, you can programmatically apply additional filters by setting the filters property.
-For more information about filters visit https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters.
+For more information about filters visit https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Filters.
 
 	```javascript
 	var embedConfig = {
@@ -271,7 +271,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	  theme: {themeJson: ...}
 	};
 	```
-	You can learn more about themes by visiting  [Apply Report Themes section](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes#1-apply-theme-on-load).
+	You can learn more about themes by visiting  [Apply Report Themes section](https://github.com/yvamsichowdary/PowerBi-Dynamic-Wiki/wiki/Apply-Report-Themes#1-apply-theme-on-load).
 	
 	The contrast modes available are:
 	```javascript
